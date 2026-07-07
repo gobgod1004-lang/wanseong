@@ -1,0 +1,6 @@
+{
+  "name": "Cancer Nanocarrier Simulator Lab",
+  "description": "암세포 신생혈관 유도 및 항암제 효과 분석과 덴드리머 나노 약물전달 시스템(DDS)을 통합 시뮬레이션하는 전문 교육 의과학 플랫폼입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

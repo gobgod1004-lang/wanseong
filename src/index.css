@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+.tile {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  top: -60px;
+}
+.tileL {
+  background: #7dffd9;
+  box-shadow: 0 0 14px #7dffd9;
+}
+.tileR {
+  background: #ffa64d;
+  box-shadow: 0 0 14px #ffa64d;
+}
+
